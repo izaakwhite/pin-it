@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Pin It",
+    "slug": "pin-it",
+    "scheme": "pinit",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": { "supportsTablet": true, "bundleIdentifier": "io.github.izaakwhite.pinit" },
+    "android": {
+      "package": "io.github.izaakwhite.pinit",
+      "adaptiveIcon": {
+        "backgroundColor": "#E8402A",
+        "foregroundImage": "./assets/android-icon-foreground.png"
+      }
+    },
+    "web": { "favicon": "./assets/favicon.png", "output": "single" },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      ["expo-splash-screen", { "image": "./assets/splash-icon.png", "imageWidth": 160, "backgroundColor": "#E8402A" }],
+      ["expo-image-picker", { "photosPermission": "Pin It uses the photos you choose to add them to your pins.", "cameraPermission": false, "microphonePermission": false }],
+      ["expo-location", { "locationWhenInUsePermission": "Pin It uses your location once, when you tap the locate button, to center the map." }]
+    ],
+    "experiments": { "baseUrl": "/pin-it/app" }
+  }
+}

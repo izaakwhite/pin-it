@@ -1,0 +1,16 @@
+{
+  "name": "pin-it",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "app": "npm run start -w mobile",
+    "app:web": "npm run web -w mobile",
+    "web": "npm run dev -w web",
+    "test": "npm test -w @pin-it/shared",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "build": "npm run build -w web && npm run export:web -w mobile && node scripts/assemble.mjs"
+  }
+}

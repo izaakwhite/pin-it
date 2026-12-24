@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pin It</title>
+    <meta name="description" content="A shared map for you and your friends. Pin the spots you love, add a note or a photo, and see theirs." />
+    <meta property="og:title" content="Pin It" />
+    <meta property="og:description" content="A shared map for you and your friends." />
+    <meta name="theme-color" content="#E8402A" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="/pin-it/"><img src="/icon.svg" alt="" width="34" height="34" />Pin It</a>
+      <nav>
+        <a href="#pins">How pins work</a>
+        <a href="https://github.com/izaakwhite/pin-it">GitHub</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="pitch">
+          <h1>Your friends know all the good spots.</h1>
+          <p>Pin It is one map you share with them. Drop a pin, say why it’s worth the trip, and see everything they’ve saved.</p>
+          <a class="button" href="app/">Try the prototype</a>
+          <p class="small">Runs in your browser. Your pins stay on your device.</p>
+        </div>
+        <div class="demo">
+          <div id="map" aria-label="Demo map of New York pins"></div>
+          <div id="people" role="group" aria-label="Show pins from"></div>
+          <article id="card" aria-live="polite"></article>
+        </div>
+      </section>
+
+      <section class="pins" id="pins">
+        <h2>Read the map at a glance</h2>
+        <div class="anatomy">
+          <figure><span class="bullet" style="--c: #f07a13; --t: #17181a"><b>D</b></span><figcaption><strong>The color is the kind of place.</strong> Orange is food. You can change any pin’s color.</figcaption></figure>
+          <figure><span class="bullet" style="--c: #1565d8; --t: #fff"><b>S</b></span><figcaption><strong>The letter is the friend.</strong> S is Sofia, who has opinions about sunsets.</figcaption></figure>
+          <figure><span class="bullet diamond" style="--c: #d92c82; --t: #fff"><b>M</b></span><figcaption><strong>A diamond is a lowkey spot.</strong> The places you’d only tell a friend about.</figcaption></figure>
+        </div>
+        <ul id="key" aria-label="Pin colors"></ul>
+      </section>
+
+      <section class="private">
+        <h2>Friends only, from the start</h2>
+        <div>
+          <p>There’s no public feed. Pins go to friends you’ve accepted, and you can keep any pin to yourself.</p>
+          <p>Pin It shares places, not where you are. It only checks your location when you tap the locate button.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Pin It is an early prototype. Maya, Dre and Sofia are made up; the places are real.</p>
+      <a href="app/">Open the prototype</a>
+    </footer>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
